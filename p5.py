@@ -495,6 +495,11 @@ for i in range(n):
 # 2 2     
 # 3 3 3   
 # 4 4 4 4 
+# enter the number of col : 4
+# 1       
+# 2 2     
+# 3 3 3   
+# 4 4 4 4 
 
 
 
