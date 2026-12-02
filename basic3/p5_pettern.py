@@ -478,74 +478,417 @@
 # 4 4 4 4 
 
 #==================================================================================================================== 
-n = int(input("enter the number of col : "))
-val = 1
+# n = int(input("enter the number of col : "))
+# val = 1
+# for i in range(n):
+#     for j in range(n):
+#         if i>=j:
+#             print(val,end=" ")
+           
+#         else:
+#             print(" ",end=" ")
+#     print()
+#     val +=1
+
+# enter the number of col : 4
+# 1       
+# 2 2     
+# 3 3 3   
+# 4 4 4 4 
+
+#==================================================================================================================== 
+# n = int(input("enter the number of col : "))
+# val = 64+n
+
+# for i in range(n):
+#     for j in range(n):
+#         if i>=j:
+#             print(chr(val),end=" ")
+           
+#         else:
+#             print(" ",end=" ")
+#     print()
+#     val -=1
+
+# enter the number of col : 5
+# E         
+# D D       
+# C C C     
+# B B B B   
+# A A A A A 
+
+
+# #==================================================================================================================== 
+# n = int(input("enter the number of col : "))
+# for i in range(n):
+#     val = 64+n
+#     for j in range(n):
+#         if i>=j:
+#             print(chr(val),end=" ")
+#             val -=1
+           
+#         else:
+#             print(" ",end=" ")
+#     print()
+
+# enter the number of col : 4
+# D       
+# D C     
+# D C B   
+# D C B A 
+
+# #==================================================================================================================== 
+# n = int(input("enter the number of col : "))
+# for i in range(n):
+#     val = 64+n
+#     for j in range(n):
+#         if i>=j:
+#             print(chr(val),end=" ")
+#             val -=1             
+           
+#         else:
+#             print(" ",end=" ")
+#     print()
+
+# enter the number of col : 4
+# D       
+# D C     
+# D C B   
+# D C B A 
+
+
+# #==================================================================================================================== 
+# n = int(input("enter the number of col : "))
+# val = 64+n
+# for i in range(n):
+#     for j in range(n):
+#         if i>=j:
+#             print(chr(val),end=" ")
+#             val -=1
+#             if val < 65 : val = 64 +n             
+           
+#         else:
+#             print(" ",end=" ")
+#     print()
+
+# enter the number of col : 4
+# D       
+# C B     
+# A D C   
+# B A D C 
+
+#==================================================================================================================== 
+# n = int(input("enter the number of col : "))
+# val = 65
+# for i in range(n):
+#     for j in range(n):
+#         if i<=j:
+#             print(chr(val),end=" ")
+           
+#         else:
+#             print(" ",end=" ")
+#     val +=1             
+#     print()
+# enter the number of col : 4
+# A A A A 
+#   B B B 
+#     C C 
+#       D 
+
+#==================================================================================================================== 
+# n = int(input("enter the number of row & col : "))
+# for i in range(n):
+#     val = 65
+#     for j in range(n):
+#         if i<=j:
+#             print(chr(val),end=" ")
+           
+#         else:
+#             print(" ",end=" ")
+#         val +=1             
+#     print()
+# enter the number of row & col : 4
+# A B C D 
+#   B C D 
+#     C D 
+#       D 
+
+
+
+
+# #==================================================================================================================== 
+# n = int(input("enter the number of row & col : "))
+# for i in range(n):
+#     val = 65
+#     for j in range(n):
+#         if i<=j:
+#             print(chr(val),end=" ")
+#             val +=1             
+           
+#         else:
+#             print(" ",end=" ")
+#     print()
+# enter the number of row & col : 4
+# A B C D 
+#   A B C 
+#     A B 
+#       A 
+
+#==================================================================================================================== 
+# n = int(input("enter the number of row & col : "))
+# val = 65
+# for i in range(n):
+#     for j in range(n):
+#         if i<=j:
+#             print(chr(val),end=" ")
+#             val +=1             
+           
+#         else:
+#             print(" ",end=" ")
+#     print()
+# enter the number of row & col : 4
+# A B C D 
+#   E F G 
+#     H I 
+#       J 
+
+#==================================================================================================================== 
+# n = int(input("enter the number of row & col : "))
+# val = 1
+# for i in range(n):
+#     for j in range(n):
+#         if i<=j:
+#             print(val,end=" ")
+           
+#         else:
+#             print(" ",end=" ")
+#     print()
+#     val +=1     
+
+# enter the number of row & col : 4
+# 1 1 1 1 
+#   2 2 2 
+#     3 3 
+#       4         
+
+
+#==================================================================================================================== 
+# n = int(input("enter the number of row & col : "))
+# for i in range(n):
+#     val = 1
+#     for j in range(n):
+#         if i<=j:
+#             print(val,end=" ")
+#             val +=1             
+           
+#         else:
+#             print(" ",end=" ")
+#     print()
+# enter the number of row & col : 4
+# 1 2 3 4 
+#   1 2 3 
+#     1 2 
+#       1 
+#==================================================================================================================== 
+# n = int(input("enter the number of row & col : "))
+# for i in range(n):
+#     val = n
+#     for j in range(n):
+#         if i<=j:
+#             print(val,end=" ")
+#             val -=1             
+           
+#         else:
+#             print(" ",end=" ")
+#     print()
+
+# enter the number of row & col : 4
+# 4 3 2 1 
+#   4 3 2 
+#     4 3 
+#       4 
+    #==================================================================================================================== 
+# n = int(input("enter the number of row & col : "))
+# val = 1
+# for i in range(n):
+#     for j in range(n):
+#         if i>=j:
+#             print(val,end=" ")
+           
+#         else:
+#             print(" ",end=" ")
+#     print()
+#     val +=1             
+# enter the number of row & col : 4
+# 1       
+# 2 2     
+# 3 3 3   
+# 4 4 4 4 
+
+# #==================================================================================================================== 
+# n = int(input("enter the number of row & col : "))
+# for i in range(n):
+#     val = 1
+#     for j in range(n):
+#         if i>=j:
+#             print(val,end=" ")
+#             val +=1             
+           
+#         else:
+#             print(" ",end=" ")
+#     print()
+
+# enter the number of row & col : 4
+# 1       
+# 1 2     
+# 1 2 3   
+# 1 2 3 4 
+
+# #==================================================================================================================== 
+# n = int(input("enter the number of row & col : "))
+# val = 1
+# for i in range(n):
+#     for j in range(n):
+#         if i>=j:
+#             print(val,end=" ")
+#             val +=1 
+#             if val > 9 : val =1            
+           
+#         else:
+#             print(" ",end=" ")
+#     print()
+# enter the number of row & col : 4
+# 1       
+# 2 3     
+# 4 5 6   
+# 7 8 9 1 
+
+# #==================================================================================================================== 
+# n = int(input("enter the number of row & col : "))
+# for i in range(n):
+#     val = 1
+#     for j in range(n):
+#         if i>=j:
+#             print(val,end=" ")
+#             val +=1             
+           
+#         else:
+#             print(" ",end=" ")
+#     print()
+# enter the number of row & col : 4
+# 1       
+# 2 3     
+# 4 5 6   
+# 7 8 9 1 
+
+
+# #==================================================================================================================== 
+# n = int(input("enter the number of row & col : "))
+# val = 65
+# for i in range(n):
+#     for j in range(n):
+#         if i>=j:
+#             print(chr(val),end=" ")
+           
+#         else:
+#             print(" ",end=" ")
+#     val +=1             
+#     print()
+
+# enter the number of row & col : 4
+# A       
+# B B     
+# C C C   
+# D D D D 
+
+# #==================================================================================================================== 
+# n = int(input("enter the number of row & col : "))
+# for i in range(n):
+#     val = 65
+#     for j in range(n):
+#         if i>=j:
+#             print(chr(val),end=" ")
+#             val +=1             
+           
+#         else:
+#             print(" ",end=" ")
+#     print()
+
+# enter the number of row & col : 4
+# A       
+# A B     
+# A B C   
+# A B C D 
+
+# # #==================================================================================================================== 
+# n = int(input("enter the number of row & col : "))
+# val = 1
+# for i in range(n):
+#     for j in range(n):
+#         if i>=j:
+#             print(val,end=" ")
+#             val +=1      
+#             if val >9 : val = 1       
+           
+#         else:
+#             print(" ",end=" ")
+#     print()
+
+# enter the number of row & col : 4
+# 1       
+# 2 3     
+# 4 5 6   
+# 7 8 9 1 
+
+# #==================================================================================================================== 
+# n = int(input("enter the number of row & col : "))
+# val = 65    
+# for i in range(n):
+#     for j in range(n):
+#         if i>=j:
+#             print(chr(val),end=" ")
+           
+#         else:
+#             print(" ",end=" ")
+#     print()
+#     val +=1             
+# enter the number of row & col : 4
+# A       
+# B B     
+# C C C   
+# D D D D 
+
+
+# #==================================================================================================================== 
+n = int(input("enter the number of row & col : "))
 for i in range(n):
+    val = 65
     for j in range(n):
         if i>=j:
-            print(val,end=" ")
+            print(chr(val),end=" ")
+            val +=1             
            
         else:
             print(" ",end=" ")
     print()
-    val +=1
 
-# enter the number of col : 4
-# 1       
-# 2 2     
-# 3 3 3   
-# 4 4 4 4 
-# enter the number of col : 4
-# 1       
-# 2 2     
-# 3 3 3   
-# 4 4 4 4 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+# enter the number of row & col : 4
+# A       
+# A B     
+# A B C   
+# A B C D 
+# #==================================================================================================================== 
+n = int(input("enter the number of row & col : "))
+for i in range(n):
+    val = 1
+    for j in range(n):
+        if i>=j:
+            print(val,end=" ")
+            val +=1             
+           
+        else:
+            print(" ",end=" ")
+    print()
 
 
 
