@@ -76,5 +76,5 @@ for i in range(n):
     a=b
     b=c
 
-# ENTER THE NUMBER : 10
-# 0 1 1 2 3 5 8 13 21 34
+# ENTER THE NUMBER : 9
+# 0 1 1 2 3 5 8 13 21
