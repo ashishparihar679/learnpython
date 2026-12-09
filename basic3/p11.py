@@ -11,9 +11,6 @@ if n % sum == 0:
     print(f"{n} THE NUMBER IS Hashads NUMBER")
 else:
     print(f"{n} THE NUMBER IS Hashads NOT NUMBER")
-    print(f"{n} THE NUMBER IS Hashads NOT NUMBER")
-    print(f"{n} THE NUMBER IS Hashads NOT NUMBER")
-    print(f"{n} THE NUMBER IS Hashads NOT NUMBER")
 
 # palindrom
 # 1 to n palindrom number
