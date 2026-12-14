@@ -14,3 +14,5 @@ print(hcf)
 #     if n1%i==0 and n2%i==0:
 #         hcf=i
 # print(hcf)
+# print(hcf)
+# print(hcf)
