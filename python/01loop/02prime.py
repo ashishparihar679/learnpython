@@ -54,21 +54,41 @@
 #    print("NOT PRIME")
 
 
-n=int(input("enter number : "))
-i=1
-cnt=0
-while(n>=i):
-    if(n%i==0):
-       cnt+=1
-      #  print(n)
-    i+=1
+# n=int(input("enter number : "))
+# i=1
+# cnt=0
+# while(n>=i):
+#     if(n%i==0):
+#        cnt+=1
+#       #  print(n)
+#     i+=1
 
-if(cnt==2):
-   print("prime")
-else:
-   print("not prime")
+# if(cnt==2):
+#    print("prime")
+# else:
+#    print("not prime")
    
 
+
+n = int(input("Enter number: "))
+
+num = 2
+count = 0
+
+while count < n:
+    i = 1
+    cnt = 0
+
+    while num >= i:
+        if num % i == 0:
+            cnt += 1
+        i += 1
+
+    if cnt == 2:
+        print(num, end=" ")
+        count += 1
+
+    num += 1
 
 
 
