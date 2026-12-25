@@ -15,4 +15,5 @@ for i in range(len(i_p)):
 
 print(val)
 print(total)
+print(total)
     
