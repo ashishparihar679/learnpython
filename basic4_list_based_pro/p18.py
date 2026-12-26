@@ -14,6 +14,4 @@ for i in range(len(i_p)):
     cnt=0
 
 print(val)
-print(total)
-print(total)
-    
+print(total)    
